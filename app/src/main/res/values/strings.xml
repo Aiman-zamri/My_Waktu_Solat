@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Waktu Solat</string>
+    <string name="title_prayer_times">Prayer Times</string>
+    <string name="title_settings">Zone &amp; Settings</string>
+    <string name="title_about">About &amp; Data Sources</string>
+
+    <!-- Prayer Names -->
+    <string name="prayer_imsak">Imsak</string>
+    <string name="prayer_fajr">Subuh</string>
+    <string name="prayer_syuruk">Syuruk</string>
+    <string name="prayer_dhuha">Dhuha</string>
+    <string name="prayer_dhuhr">Zohor</string>
+    <string name="prayer_asr">Asar</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Isyak</string>
+
+    <!-- Countdown Card -->
+    <string name="next_prayer_label">NEXT PRAYER</string>
+    <string name="countdown_label">Countdown to %1$s</string>
+    <string name="time_remaining">Remaining Time</string>
+    <string name="passed">Passed</string>
+    <string name="now_time">Now</string>
+
+    <!-- Offline Banner -->
+    <string name="offline_mode_banner">Offline mode: Showing cached timetable</string>
+    <string name="btn_retry">Retry</string>
+
+    <!-- Settings -->
+    <string name="search_zone_hint">Search state or zone (e.g. TRG01, Kuala Terengganu)...</string>
+    <string name="select_zone_title">Select Malaysian Zone</string>
+    <string name="daily_reminder_title">Daily Prayer Reminder</string>
+    <string name="daily_reminder_desc">Send a notification reminder before Subuh prayer each day</string>
+    <string name="zone_updated">Zone updated to %1$s</string>
+
+    <!-- About Screen -->
+    <string name="about_app_description">My Waktu Solat provides accurate daily prayer times across all Malaysian states and zones with offline caching support.</string>
+    <string name="data_source_title">Data Provider &amp; Attribution</string>
+    <string name="data_source_desc">Prayer time calculations are based on official JAKIM data provided via the open-source Waktu Solat API.</string>
+    <string name="offline_cache_info_title">Offline Caching</string>
+    <string name="offline_cache_info_desc">Monthly prayer schedules are stored locally using Room SQLite Database. Once loaded, the app functions completely offline without internet connectivity.</string>
+    <string name="btn_visit_api">Visit API Website</string>
+    <string name="btn_share_app">Share App</string>
+    <string name="btn_share_prayer_times">Share Today\'s Times</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Daily Prayer Reminders</string>
+    <string name="notification_channel_desc">Notifications for daily prayer reminders</string>
+    <string name="notification_title">Daily Prayer Reminder</string>
+    <string name="notification_content">Don\'t forget to perform your prayers on time today. Subuh time is approaching!</string>
+    <string name="permission_required">Notification permission is required to send daily reminders.</string>
+</resources>
